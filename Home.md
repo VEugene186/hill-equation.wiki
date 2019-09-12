@@ -3,7 +3,8 @@
 
 \ddot{x}+\omega^2(1+a\cos t) x = 0
 
-2. Уравнение Матье из работы I.Kovacic, R.Rand, S.M.Sah Mathieu's Equation and Iis Generalizations:
+2. Уравнение Матье из работы I.Kovacic, R.Rand, S.M.Sah Mathieu's Equation and Iis Generalizations
+
 \ddot{x}+(\delta + \epsilon*cos t) x = 0
 
 3. Линейная система второго порядка с периодическими коэффициентами, возникающая при анализе перманентных вращений тела с неподвижной точкой и переменными моментами инерции (возмущение случая Эйлера-Пуансо).
